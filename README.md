@@ -4,6 +4,6 @@ An interactive guide to life insurance under the Philippine Insurance Code: the 
 
 Commercial Law 1 · Group #2 · Block 3D
 
-Live site: https://margaratadave-cmd.github.io/life_insurancematrix/
+Live site: https://margaratadave-cmd.github.io/life_insurance/
 
 Created solely for academic purposes. Nothing on this site is legal advice.
