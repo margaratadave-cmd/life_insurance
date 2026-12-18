@@ -500,7 +500,9 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px;backgroun
 @keyframes sheen{0%{transform:translateX(-170%) skewX(-16deg)}38%,100%{transform:translateX(340%) skewX(-16deg)}}
 .heart:focus-visible .rim{stroke:#9FE0FF;stroke-width:3px}
 @media (hover:hover) and (pointer:fine){.heart:hover .glass{background-color:rgb(255 255 255/.08)}}
-.hint{margin:0;color:rgb(255 255 255/.78);font-size:14px;font-weight:500;letter-spacing:-.006em}
+.ltitle{margin:0 0 -4px;padding:0 20px;text-align:center;text-transform:uppercase;font-size:clamp(34px,8.2vw,84px);font-weight:600;line-height:1;letter-spacing:.07em;text-indent:.07em;color:#fff;background:linear-gradient(180deg,#fff 30%,#B9E1FF);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 0 40px rgb(92 194 255/.25);text-wrap:balance;animation:lin .7s var(--ease-out) .1s both}
+.hint{margin:0;padding:0 24px;max-width:34ch;text-align:center;color:rgb(255 255 255/.82);font-size:clamp(15px,1.5vw,17px);font-weight:500;line-height:1.45;letter-spacing:-.006em;text-wrap:balance;animation:lin .7s var(--ease-out) .3s both}
+@keyframes lin{from{opacity:0;transform:translateY(8px);filter:blur(4px)}}
 
 /* press feedback: the page heard the tap */
 .btn:active,.filters button:active,.seg button:active,.opt:active,.fa .bt button:active,.node:active,.x:active,.dock .pl:active,.chip:active,.rlist button:active,.qo button:not(:disabled):active{transform:scale(.97)}
@@ -524,6 +526,7 @@ button,.chip,nav a,.case a{-webkit-tap-highlight-color:transparent;touch-action:
   .home,.roof,.warm,.fam .p1,.fam .p2,.fam .p3,.hheart{animation:fade .3s ease both!important}
   #intro.opening .lobby{transform:none;filter:none}
   .view.on,.anim,.expl,.pop,dialog.file[open],.bigstamp{animation:fade .2s ease both!important}
+  .ltitle,.hint{animation:fade .4s ease both!important}
   dialog.file.closing{animation:none!important}
   .js .rv{transform:none;transition:opacity .3s ease!important}
   .life .fill{transform:none}
@@ -722,7 +725,7 @@ button,.chip,nav a,.case a{-webkit-tap-highlight-color:transparent;touch-action:
   <div class="door l"></div><div class="door r"></div>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="heartclip" clipPathUnits="objectBoundingBox"><path transform="scale(.05 .05714)" d="M10 17.5C10 17.5 0 11.6 0 5.4C0 2.4 2.3 0 5.2 0C7.3 0 9 1.2 10 3C11 1.2 12.7 0 14.8 0C17.7 0 20 2.4 20 5.4C20 11.6 10 17.5 10 17.5Z"/></clipPath></defs></svg>
   <div class="lobby">
-    <p class="sr" id="intro-t">Life Insurance</p>
+    <h1 class="ltitle" id="intro-t">Life Insurance</h1>
     <button class="heart" data-act="enter" id="enter-btn" aria-label="Enter Life Insurance. Lobby music will play.">
       <span class="beatwrap">
         <svg class="hshadow" viewBox="-2 -1 24 22" aria-hidden="true"><path d="M10 17.5C10 17.5 0 11.6 0 5.4C0 2.4 2.3 0 5.2 0C7.3 0 9 1.2 10 3C11 1.2 12.7 0 14.8 0C17.7 0 20 2.4 20 5.4C20 11.6 10 17.5 10 17.5Z"/></svg>
@@ -742,7 +745,7 @@ button,.chip,nav a,.case a{-webkit-tap-highlight-color:transparent;touch-action:
         </svg>
       </span>
     </button>
-    <p class="hint" aria-hidden="true">Press the heart to enter</p>
+    <p class="hint">Click the heart for a premium on wisdom, at no extra cost!</p>
   </div>
 </div>
 
